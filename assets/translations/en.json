@@ -1,0 +1,44 @@
+{
+  "app_title": "Notice 101",
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "new_label": "New",
+    "unread_badge_semantics": "{} unread notices",
+    "change_language": "বাংলা",
+    "change_language_tooltip": "Switch language"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "message": "New notices from your school show up here",
+    "caught_up_title": "You're all caught up",
+    "caught_up_message": "There are no unread notices right now."
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "message": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "snackbar": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_all_failed": "Couldn't mark all as read",
+    "retry": "Retry"
+  },
+  "menu": {
+    "more": "More options",
+    "dark_mode": "Dark mode",
+    "light_mode": "Light mode"
+  }
+}
