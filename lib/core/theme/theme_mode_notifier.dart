@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Selected theme (system / light / dark).
-/// PHASE 1: plain ValueNotifier. Phase 2 makes it a Riverpod provider + saves it.
+// Selected theme. Changed by the toggle in the app bar.
 final ValueNotifier<ThemeMode> themeModeNotifier = ValueNotifier(
   ThemeMode.system,
 );
