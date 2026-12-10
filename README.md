@@ -125,7 +125,12 @@ All taken on one phone (1080 × 2400).
 |---|---|---|
 | ![](docs/screenshots/Empty_state.png) | ![](docs/screenshots/Error_state.png) | ![](docs/screenshots/Dark_mode.png) |
 
-Screen recording (30 s): [docs/video/demo.mp4](docs/video/demo.mp4)
+## Screen recording
+
+A 1min walkthrough: loading, opening a notice, filters, swipe with undo, save failed with rollback, and dark mode.
+
+https://github.com/user-attachments/assets/145b8824-a467-4f4e-8604-3be5021843c8
+
 
 ## AI usage
 
