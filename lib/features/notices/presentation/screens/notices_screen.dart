@@ -214,6 +214,8 @@ class NoticesScreen extends ConsumerWidget {
       ..showSnackBar(
         SnackBar(
           content: Text(message),
+          duration: const Duration(seconds: 4),
+          persist: false,
           action: SnackBarAction(label: actionKey.tr(), onPressed: onAction),
         ),
       );

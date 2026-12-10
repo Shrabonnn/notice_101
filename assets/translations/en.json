@@ -34,6 +34,9 @@
   },
   "swipe": { "mark_read": "Mark read", "mark_unread": "Mark unread" },
   "snackbar": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_all_failed": "Couldn't mark all as read",
+    "retry": "Retry",
     "marked_read": "Marked as read",
     "marked_unread": "Marked as unread",
     "mark_unread_failed": "Couldn't mark as unread",

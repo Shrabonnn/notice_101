@@ -72,6 +72,8 @@ class MockApiInterceptor extends Interceptor {
         _ok(options, {
           'server_time': DateTime.now().toIso8601String(),
           'notices': list.map(Map<String, dynamic>.of).toList(),
+          //empty state
+          //'notices': <Map<String, dynamic>>[],
         }),
       );
     }
