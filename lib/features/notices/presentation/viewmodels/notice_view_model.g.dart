@@ -41,7 +41,7 @@ final class NoticeViewModelProvider
   }
 }
 
-String _$noticeViewModelHash() => r'bc6de8ec76fcd08298749bf7e72d9ffa5ac036b9';
+String _$noticeViewModelHash() => r'977111661f42e5bf99357604509fed9baf9f88df';
 
 abstract class _$NoticeViewModel extends $Notifier<NoticeState> {
   NoticeState build();

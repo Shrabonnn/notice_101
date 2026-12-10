@@ -5,7 +5,7 @@ import '../../../../core/utils/app_sizes.dart';
 
 /// Grey placeholder rows while notices load. A slow pulse, no extra package.
 class NoticeListSkeleton extends StatefulWidget {
-  const NoticeListSkeleton({super.key, this.itemCount = 5});
+  const NoticeListSkeleton({super.key, this.itemCount = 15});
 
   final int itemCount;
 

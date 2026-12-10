@@ -28,7 +28,10 @@ class MockApiInterceptor extends Interceptor {
   static bool checkInternet = true;
 
   // In-memory "database". A read here shows up in the next GET.
-  List<Map<String, dynamic>>? _notices;
+  static List<Map<String, dynamic>>? _notices;
+
+  // Debug: forget all reads, back to the JSON file.
+  static void resetData() => _notices = null;
 
   @override
   Future<void> onRequest(
@@ -84,15 +87,17 @@ class MockApiInterceptor extends Interceptor {
       return handler.resolve(_ok(options, {'updated': updated}));
     }
 
-    final match = RegExp(r'^/notices/([^/]+)/read$').firstMatch(path);
+    // /notices/{id}/read or /notices/{id}/unread (unread is for swipe).
+    final match = RegExp(r'^/notices/([^/]+)/(read|unread)$').firstMatch(path);
     if (!isGet && match != null) {
       final id = match.group(1)!;
+      final isRead = match.group(2) == 'read';
       final notice = notices.where((n) => n['id'] == id).firstOrNull;
       if (notice == null) {
         return handler.reject(_error(options, 404, 'Notice not found'));
       }
-      notice['is_read'] = true;
-      return handler.resolve(_ok(options, {'id': id, 'is_read': true}));
+      notice['is_read'] = isRead;
+      return handler.resolve(_ok(options, {'id': id, 'is_read': isRead}));
     }
 
     return handler.reject(_error(options, 404, 'Unknown route $path'));

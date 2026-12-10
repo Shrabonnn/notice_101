@@ -9,6 +9,7 @@ import 'core/theme/theme_mode_notifier.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await EasyLocalization.ensureInitialized();
+  await loadThemeMode();
 
   runApp(
     ProviderScope(

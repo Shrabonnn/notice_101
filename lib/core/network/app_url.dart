@@ -7,4 +7,5 @@ class AppUrl {
   static const String notices = '$baseUrl/notices';
   static const String markAllRead = '$baseUrl/notices/read-all';
   static String markRead(String id) => '$baseUrl/notices/$id/read';
+  static String markUnread(String id) => '$baseUrl/notices/$id/unread';
 }
